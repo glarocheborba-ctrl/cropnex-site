@@ -179,7 +179,7 @@ button{font-family:inherit}
               <p style="font:400 15px/1.6 Archivo,sans-serif;color:#6b5c4a;margin:0 0 22px;flex:1;text-wrap:pretty">{{ p.short }}</p>
               <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #e6ddcd;padding-top:16px">
                 <span style="font:500 11.5px/1.45 'JetBrains Mono',monospace;color:#8d7f6d;white-space:pre-line">{{ p.dose }}</span>
-                <a onClick="{{ p.open }}" style="font:600 13.5px/1 Archivo,sans-serif;color:#3A2E23">{{ t.seeProduct }}</a>
+                <a onClick="{{ p.open }}" style="font:600 13.5px/1 Archivo,sans-serif;color:#3A2E23;white-space:nowrap;flex:none">{{ t.seeProduct }}</a>
               </div>
             </div>
           </article>
@@ -282,7 +282,7 @@ button{font-family:inherit}
             <p style="font:400 14.5px/1.55 Archivo,sans-serif;color:#6b5c4a;margin:0 0 18px;flex:1;text-wrap:pretty">{{ p.short }}</p>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #e6ddcd;padding-top:14px">
               <span style="font:500 11px/1.45 'JetBrains Mono',monospace;color:#8d7f6d;white-space:pre-line">{{ p.dose }}</span>
-              <a onClick="{{ p.open }}" style="font:600 13px/1 Archivo,sans-serif;color:#3A2E23">{{ t.details }}</a>
+              <a onClick="{{ p.open }}" style="font:600 13px/1 Archivo,sans-serif;color:#3A2E23;white-space:nowrap;flex:none">{{ t.details }}</a>
             </div>
           </div>
         </article>
@@ -579,7 +579,7 @@ const PRODUCTS = [
     PT:{tag:'Condicionador de água',short:'5 em 1: reduz e tampona o pH, sequestra dureza, antideriva e espalhante.',what:'Adjuvante multifuncional 5 em 1 que auxilia na estabilização da calda.',benefits:['Reduz e tampona o pH da água','Sequestra dureza (Ca, Mg, Fe)','Ação antideriva e espalhante']},
     EN:{tag:'Water conditioner',short:'5-in-1: lowers and buffers pH, sequesters hardness, anti-drift and spreader.',what:'Multifunctional 5-in-1 adjuvant that helps stabilize the spray mix.',benefits:['Lowers and buffers water pH','Sequesters hardness (Ca, Mg, Fe)','Anti-drift and spreading action']},
     ES:{tag:'Acondicionador de agua',short:'5 en 1: reduce y tampona el pH, secuestra dureza, antideriva y extensor.',what:'Adyuvante multifuncional 5 en 1 que ayuda a estabilizar el caldo.',benefits:['Reduce y tampona el pH del agua','Secuestra dureza (Ca, Mg, Fe)','Acción antideriva y extensora']} },
-  { slug:'espume', name:'CROPNEX ESPUME CONTROL', func:'foam', alvos:['fung','inse','herb'], dose:'10–30 mL/100 L',
+  { slug:'espume', name:'CROPNEX ESPUME CONTROL', func:'foam', alvos:['fung','inse','herb'], dose:{PT:'10–30 mL/100 L (preventivo)\n30–100 mL/100 L (corretivo)',EN:'10–30 mL/100 L (preventive)\n30–100 mL/100 L (corrective)',ES:'10–30 mL/100 L (preventivo)\n30–100 mL/100 L (correctivo)'},
     PT:{tag:'Antiespumante',short:'Colapsa a espuma no tanque e libera 100% do volume útil.',what:'Antiespumante que colapsa a espuma formada no tanque durante o preparo da calda.',benefits:['Elimina a espuma no tanque','Libera 100% do volume útil','Agiliza o abastecimento']},
     EN:{tag:'Antifoam',short:'Collapses foam in the tank and frees 100% of the usable volume.',what:'Antifoam that collapses the foam formed in the tank while preparing the spray mix.',benefits:['Eliminates foam in the tank','Frees 100% of the usable volume','Speeds up tank filling']},
     ES:{tag:'Antiespumante',short:'Colapsa la espuma en el tanque y libera el 100% del volumen útil.',what:'Antiespumante que colapsa la espuma formada en el tanque durante la preparación del caldo.',benefits:['Elimina la espuma en el tanque','Libera el 100% del volumen útil','Agiliza el llenado']} },
